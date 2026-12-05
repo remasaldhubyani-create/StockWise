@@ -1,0 +1,297 @@
+/* StockWise - blue, green and yellow theme, sharp corners
+   --teal = main color (blue), --amber = highlights (green), --yellow = alerts */
+:root {
+  --teal: #1d4e89;
+  --teal-light: #e3edf9;
+  --amber: #2e8b57;
+  --amber-light: #e6f4ec;
+  --yellow: #f2c94c;
+  --yellow-light: #fdf6dc;
+  --red: #c0392b;
+  --red-light: #fbe9e7;
+  --bg: #f8f9fb;
+  --line: #e1e5ea;
+  --text: #1f2933;
+  --muted: #5b6672;
+}
+
+body {
+  font-family: "Figtree", Arial, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+h1, h2, h3 {
+  font-family: "Poppins", Arial, sans-serif;
+  color: var(--teal);
+  margin: 0 0 12px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 32px;
+  background: var(--teal);
+  color: white;
+}
+.navbar nav {
+  flex: 1;
+}
+.logo {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 22px;
+}
+.logo img {
+  width: 30px;
+  height: 30px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.logo span {
+  color: var(--amber);
+}
+.who {
+  font-size: 14px;
+  opacity: 0.85;
+}
+.navbar .link {
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  color: white;
+  padding: 6px 10px;
+}
+.navbar .link.active {
+  border-bottom-color: var(--amber);
+  font-weight: bold;
+}
+
+/* ---------- Page ---------- */
+.main {
+  max-width: 940px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+.footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 20px;
+  border-top: 6px solid var(--amber);
+}
+.center {
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* white card, like the slides */
+.box {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+}
+.box.top-teal {
+  border-top: 4px solid var(--teal);
+}
+.box.top-amber {
+  border-top: 4px solid var(--amber);
+}
+
+/* ---------- Forms and buttons ---------- */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+input,
+select {
+  padding: 8px;
+  margin: 4px 4px 4px 0;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  font: inherit;
+}
+input:focus,
+select:focus {
+  outline: 2px solid var(--teal-light);
+  border-color: var(--teal);
+}
+.form input,
+.form select,
+.auth input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+button {
+  padding: 8px 14px;
+  margin: 4px 4px 4px 0;
+  border: 1px solid var(--teal);
+  border-radius: 0;
+  background: var(--teal);
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover {
+  opacity: 0.9;
+}
+button.secondary {
+  background: white;
+  color: var(--teal);
+}
+button.amber {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: white;
+}
+.link-text {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: var(--teal);
+  text-decoration: underline;
+}
+
+/* ---------- Log in / Sign up ---------- */
+.auth {
+  max-width: 380px;
+  margin: 60px auto;
+}
+.auth-logo {
+  display: block;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 10px;
+}
+.auth h1 {
+  text-align: center;
+  font-size: 34px;
+  margin: 0;
+}
+.auth h1 span {
+  color: var(--amber);
+}
+.auth .tagline {
+  text-align: center;
+  color: var(--muted);
+  margin: 4px 0 20px;
+}
+.auth button[type="submit"] {
+  width: 100%;
+  margin-top: 16px;
+}
+
+/* ---------- Home ---------- */
+.stats {
+  display: flex;
+  gap: 16px;
+}
+.stats .box {
+  flex: 1;
+  text-align: center;
+  border-top: 4px solid var(--teal);
+}
+.stats .box.warn {
+  border-top-color: var(--yellow);
+}
+.stats b {
+  display: block;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 30px;
+  color: var(--teal);
+}
+.stats span {
+  color: var(--muted);
+}
+
+/* ---------- Products ---------- */
+.tools {
+  margin-bottom: 14px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+th,
+td {
+  border-bottom: 1px solid var(--line);
+  padding: 10px 12px;
+  text-align: left;
+}
+th {
+  background: var(--teal);
+  color: white;
+}
+tr:hover td {
+  background: var(--teal-light);
+}
+
+/* ---------- Messages ---------- */
+.error {
+  color: var(--red);
+  background: var(--red-light);
+  padding: 8px 10px;
+  border-radius: 0;
+}
+.ok {
+  color: var(--teal);
+  background: var(--teal-light);
+  padding: 8px 10px;
+  border-radius: 0;
+}
+.alert {
+  background: var(--yellow-light);
+  border-left: 4px solid var(--yellow);
+  padding: 8px 12px;
+  margin: 8px 0;
+  border-radius: 0;
+}
+.low {
+  color: var(--red);
+  font-weight: bold;
+}
+.muted {
+  color: var(--muted);
+}
+
+/* ---------- Delete buttons (Renad) ---------- */
+button.danger {
+  background: var(--red);
+  border-color: var(--red);
+  color: white;
+}
+
+/* ---------- Download PDF (Remas): hide the menu and buttons when printing ---------- */
+@media print {
+  .navbar,
+  .footer,
+  .no-print {
+    display: none;
+  }
+  body {
+    background: white;
+  }
+  .main {
+    margin: 0;
+    max-width: none;
+  }
+  th {
+    background: white;
+    color: black;
+    border-bottom: 2px solid black;
+  }
+}
